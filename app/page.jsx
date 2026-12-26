@@ -128,11 +128,21 @@ export default function Home() {
             <h1>Designing<br />with <em>intention.</em></h1>
           </div>
           <div className="hero-aside">
-            <div className="hero-portrait">
-              <img
-                src="/photofme.jpg"
-                alt="Portrait of Firaol Bashada"
-              />
+            <div className="hero-portrait-wrap">
+              <span className="hero-portrait-ring" aria-hidden="true" />
+              <span className="hero-portrait-tick tick-tl" aria-hidden="true" />
+              <span className="hero-portrait-tick tick-tr" aria-hidden="true" />
+              <span className="hero-portrait-tick tick-bl" aria-hidden="true" />
+              <span className="hero-portrait-tick tick-br" aria-hidden="true" />
+              <div className="hero-portrait">
+                <img
+                  src="/photofme.jpg"
+                  alt="Portrait of Firaol Bashada"
+                />
+              </div>
+              <span className="hero-portrait-tag" aria-hidden="true">
+                <i /> FIG. 01
+              </span>
             </div>
             <p>I&apos;m Firaol — a software engineering student &amp; product designer who shapes clear digital experiences and evaluates AI-generated interfaces with engineering rigor.</p>
             <a className="text-link" href="#work">Explore selected work <Arrow /></a>

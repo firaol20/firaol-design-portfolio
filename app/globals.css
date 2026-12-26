@@ -4646,3 +4646,400 @@ h2 {
     color: #8b6a4e;
     border-bottom-color: #8b6a4e;
 }
+
+
+/* Hero Portrait & App-Wide Responsive Polish */
+html,
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+img,
+svg {
+    max-width: 100%;
+}
+
+.hero-portrait {
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 26px;
+    border: 1px solid var(--line);
+    background: #232730;
+    box-shadow: 0 18px 42px rgba(32, 35, 31, 0.08);
+    flex-shrink: 0;
+}
+
+.hero-portrait img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transform: scale(1.03);
+}
+
+.site-header {
+    gap: 16px;
+}
+
+.site-header nav a {
+    white-space: nowrap;
+}
+
+.header-contact {
+    white-space: nowrap;
+}
+
+.redesign-switch {
+    flex-wrap: wrap;
+}
+
+.footer-cta {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    align-items: center;
+}
+
+@media (max-width: 1080px) {
+    .section-shell {
+        padding-left: 7vw;
+        padding-right: 7vw;
+    }
+
+    .hero-main {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 36px;
+    }
+
+    .hero-portrait {
+        width: 176px;
+        height: 176px;
+        margin-bottom: 22px;
+    }
+
+    .visual-asgori-real {
+        padding: 14px 14px 30px;
+    }
+}
+
+@media (max-width: 860px) {
+    .site-header {
+        padding: 0 5vw;
+    }
+
+    .site-header nav {
+        gap: 22px;
+    }
+
+    .hero-main {
+        grid-template-columns: 1fr;
+        align-items: start;
+        gap: 32px;
+        padding: 56px 0 52px;
+    }
+
+    .hero-aside {
+        max-width: 520px;
+        padding-bottom: 0;
+    }
+
+    .hero-portrait {
+        width: 152px;
+        height: 152px;
+        margin-bottom: 20px;
+    }
+
+    .intro-inner {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project-grid {
+        gap: 44px 28px;
+    }
+
+    .approach-inner,
+    .about-section {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 760px) {
+    .section-shell {
+        padding-left: 5.5vw;
+        padding-right: 5.5vw;
+    }
+
+    .site-header {
+        height: auto;
+        min-height: 64px;
+        padding: 14px 5.5vw;
+        flex-wrap: wrap;
+        row-gap: 12px;
+    }
+
+    .site-header nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+        padding-top: 10px;
+        border-top: 1px solid rgba(217, 217, 208, 0.7);
+        overflow-x: auto;
+    }
+
+    .site-header nav a {
+        font-size: 12.5px;
+    }
+
+    .header-contact {
+        display: inline-block;
+        font-size: 12px;
+        padding-bottom: 4px;
+    }
+
+    h1 {
+        font-size: clamp(46px, 14vw, 88px);
+        line-height: 0.94;
+    }
+
+    .hero-topline {
+        flex-wrap: wrap;
+        gap: 8px 16px;
+        font-size: 9px;
+    }
+
+    .hero-main {
+        padding: 44px 0 44px;
+    }
+
+    .hero-portrait {
+        width: 136px;
+        height: 136px;
+    }
+
+    .hero-bottom {
+        flex-wrap: wrap;
+        gap: 10px 18px;
+        font-size: 9px;
+    }
+
+    .intro-inner p {
+        font-size: clamp(22px, 6vw, 30px);
+    }
+
+    .home-evaluation-section {
+        padding-bottom: 64px;
+    }
+
+    .home-eval-card {
+        padding: 22px;
+    }
+
+    .case-hero h1 {
+        font-size: clamp(40px, 12vw, 72px);
+    }
+
+    .case-facts {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .case-footer h2,
+    .evaluation-footer h2,
+    .footer h2 {
+        font-size: clamp(40px, 11vw, 72px);
+    }
+
+    .evaluation-hero {
+        padding-top: 32px;
+        padding-bottom: 56px;
+    }
+
+    .evaluation-hero h1 {
+        font-size: clamp(38px, 11vw, 64px);
+    }
+
+    .evaluation-analysis,
+    .ai-critique-inspect,
+    .ai-critique-scorecard,
+    .studio-direction-band {
+        padding-top: 52px;
+        padding-bottom: 52px;
+    }
+
+    .ai-critique-hero {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .ai-critique-hero h1 {
+        font-size: clamp(36px, 10.5vw, 56px);
+    }
+
+    .ai-original-frame,
+    .ai-redesign-frame {
+        padding: 12px;
+        border-radius: 12px;
+    }
+
+    .north-main,
+    .studio-main {
+        padding: 16px 14px;
+    }
+
+    .north-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .north-date-pill,
+    .north-cta,
+    .studio-create-btn {
+        font-size: 11.5px;
+    }
+
+    .studio-create-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .studio-phase-pills {
+        flex-wrap: wrap;
+    }
+
+    .studio-card-meta,
+    .studio-card-foot {
+        flex-wrap: wrap;
+    }
+
+    .studio-deadline-item {
+        grid-template-columns: 46px 1fr;
+    }
+
+    .studio-due-in {
+        grid-column: 2;
+        font-size: 10.5px;
+    }
+
+    .evaluation-footer-links {
+        gap: 14px 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 56px;
+    }
+}
+
+@media (max-width: 640px) {
+    .review-screen {
+        grid-template-columns: 1fr;
+    }
+
+    .review-sidebar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 12px;
+        padding: 14px 16px;
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .review-logo {
+        margin-bottom: 0;
+        margin-right: auto;
+    }
+
+    .review-nav {
+        padding: 6px 8px;
+        font-size: 10px;
+    }
+
+    .review-user {
+        display: none;
+    }
+
+    .review-main {
+        padding: 18px 16px;
+    }
+
+    .review-stats {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .review-stats div {
+        padding: 12px;
+    }
+
+    .review-stats small {
+        font-size: 9px;
+    }
+
+    .review-stats strong {
+        font-size: 24px;
+    }
+
+    .review-panels {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 420px) {
+    .site-header nav {
+        gap: 8px;
+    }
+
+    .site-header nav a {
+        font-size: 11.5px;
+    }
+
+    .header-contact {
+        display: inline-block;
+        font-size: 11px;
+    }
+
+    .hero-portrait {
+        width: 120px;
+        height: 120px;
+    }
+
+    .visual {
+        height: auto;
+        min-height: 240px;
+    }
+
+    .visual-fireguard-real {
+        height: 310px;
+    }
+
+    .visual-hone-real,
+    .visual-pilot-preview {
+        aspect-ratio: 16 / 10;
+    }
+
+    .footer-cta {
+        font-size: 11.5px;
+        gap: 10px;
+    }
+
+    .redesign-switch button {
+        font-size: 11px;
+        padding: 7px 10px;
+    }
+
+    .report-page {
+        padding: 24px 16px 48px;
+    }
+
+    .evaluation-finding {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}

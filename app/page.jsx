@@ -128,6 +128,12 @@ export default function Home() {
             <h1>Designing<br />with <em>intention.</em></h1>
           </div>
           <div className="hero-aside">
+            <div className="hero-portrait">
+              <img
+                src="/photofme.jpg"
+                alt="Portrait of Firaol Bashada"
+              />
+            </div>
             <p>I&apos;m Firaol — a software engineering student &amp; product designer who shapes clear digital experiences and evaluates AI-generated interfaces with engineering rigor.</p>
             <a className="text-link" href="#work">Explore selected work <Arrow /></a>
           </div>
